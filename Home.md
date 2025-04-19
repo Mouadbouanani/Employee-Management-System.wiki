@@ -4,13 +4,16 @@
 Bienvenue sur le wiki du projet Employee Management System ! Ce référentiel contient toute la documentation relative à notre application de gestion des employés basée sur Spring Boot.
 
 ## Table of Contents
-- [[Présentation du projet](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#project-overview)](#Présentation du projet)
-- [[Spécifications techniques](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#technical-specifications)](#technical-specifications)
-- [[Exigences fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#functional-requirements)](#functional-requirements)
-- [[Exigences non fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#non-functional-requirements)](#non-functional-requirements)
-- [[CI/CD Pipeline](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#cicd-pipeline)](#cicd-pipeline)
-- [[Getting Started](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#getting-started)](#getting-started)
-- [[Contributing Guidelines](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#contributing-guidelines)](#contributing-guidelines)
+- [[Présentation du projet](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#project-overview)]
+- [[Acteurs et rôles]()]
+- [[Spécifications techniques](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#technical-specifications)]
+- [[Exigences fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#functional-requirements)]
+- [[Exigences non fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#non-functional-requirements)]
+- [[Pipeline CI/CD](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#cicd-pipeline)]
+- [[Stratégie de tests]()]
+- [[Planification du projet]()]
+- [[Guide de démarrage](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#getting-started)]
+- [[Contribution & bonnes pratiques Git](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#contributing-guidelines)]
 
 ## Project Overview
 
