@@ -112,9 +112,6 @@ Champs requis :
   - Admin: Gestion complète des employés
   - Manager: Consultation et modification des données
   - User: Consultation uniquement des informations
-  - Développeur: Maintenance et évolution du système
-  - Testeur: Validation des fonctionnalités et sécurité
-  - DevOps: Mise en place et gestion du pipeline CI/CD
 
 ## Pipeline CI/CD
 
