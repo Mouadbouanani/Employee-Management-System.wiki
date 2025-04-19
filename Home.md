@@ -1,13 +1,13 @@
-# Employee Management System Wiki
+# Wiki du Système de Gestion des Employés
 
-## Home
-Welcome to the Employee Management System Wiki! This repository contains all the documentation for our Spring Boot based employee management application.
+## Acceuil
+Bienvenue sur le wiki du projet Employee Management System ! Ce référentiel contient toute la documentation relative à notre application de gestion des employés basée sur Spring Boot.
 
 ## Table of Contents
-- [[Project Overview](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#project-overview)](#project-overview)
-- [[Technical Specifications](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#technical-specifications)](#technical-specifications)
-- [[Functional Requirements](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#functional-requirements)](#functional-requirements)
-- [[Non-functional Requirements](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#non-functional-requirements)](#non-functional-requirements)
+- [[Présentation du projet](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#project-overview)](#project-overview)
+- [[Spécifications techniques](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#technical-specifications)](#technical-specifications)
+- [[Exigences fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#functional-requirements)](#functional-requirements)
+- [[Exigences non fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#non-functional-requirements)](#non-functional-requirements)
 - [[CI/CD Pipeline](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#cicd-pipeline)](#cicd-pipeline)
 - [[Getting Started](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#getting-started)](#getting-started)
 - [[Contributing Guidelines](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#contributing-guidelines)](#contributing-guidelines)
