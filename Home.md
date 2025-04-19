@@ -5,179 +5,185 @@ Bienvenue sur le wiki du projet Employee Management System ! Ce référentiel co
 
 ## Table of Contents
 - [[Présentation du projet](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#project-overview)]
-- [[Acteurs et rôles]()]
 - [[Spécifications techniques](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#technical-specifications)]
 - [[Exigences fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#functional-requirements)]
 - [[Exigences non fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#non-functional-requirements)]
+- [[Acteurs et rôles]()]
 - [[Pipeline CI/CD](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#cicd-pipeline)]
 - [[Stratégie de tests]()]
 - [[Planification du projet]()]
 - [[Guide de démarrage](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#getting-started)]
 - [[Contribution & bonnes pratiques Git](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#contributing-guidelines)]
 
-## Project Overview
+## Présentation du projet
 
 ### Introduction
-The Employee Management System is a web-based application designed to handle employee data management through complete CRUD operations. The system is built using Spring Boot framework with a three-tier architecture.
+Le Système de Gestion des Employés est une application web destinée à gérer les données des employés via des opérations CRUD complètes. Elle repose sur le framework Spring Boot et suit une architecture en trois couches.
 
-### Objectives
-- Develop a reliable and secure employee management system
-- Implement comprehensive CRUD functionality for employee records
-- Create an intuitive user interface using Bootstrap
-- Establish a robust CI/CD pipeline using Jenkins, Nexus, and GitHub
-- Implement proper authentication and authorization using Spring Security
+### Objectifs
+- Développer un système fiable et sécurisé pour la gestion des employés
+- Implémenter des fonctionnalités complètes de création, lecture, mise à jour et suppression (CRUD)
+- Offrir une interface utilisateur intuitive grâce à Bootstrap
+- Mettre en place un pipeline CI/CD robuste avec Jenkins, Nexus, et GitHub
+- Intégrer l'authentification et l'autorisation avec Spring Security
 
-## Technical Specifications
+## Spécifications techniques
 
 ### Architecture
-Three-tier architecture:
-- **Presentation Layer**: Controllers + Thymeleaf + Bootstrap
-- **Business Layer**: Service components
-- **Persistence Layer**: JPA Repositories
+Architecture en trois couches :
+- **Couche présentation**: Contrôleurs + Thymeleaf + Bootstrap
+- **Couche métier**: Composants de service
+- **Couche persistance**: Repositories JPA
 
-### Technology Stack
+### Technologies utilisées
 - **Backend Framework**: Spring Boot 3.1+
-- **Security**: Spring Security 6.1+
-- **Data Access**: Spring Data JPA
-- **Database**: MySQL 8.0+
+- **Sécurité**: Spring Security 6.1+
+- **Accès aux données**: Spring Data JPA
+- **Base de données**: MySQL 8.0+
 - **Frontend**: Thymeleaf + Bootstrap 5.3+
 - **Build Tool**: Maven 3.8+
-- **Version Control**: GitHub
+- **Versionnement**: GitHub
 - **CI/CD**: Jenkins
-- **Artifact Repository**: Nexus Repository Manager 3.x
+- **Gestion des artefacts**: Nexus Repository Manager 3.x
 
-### Development Environment
+### Environnement de développement
 - JDK 17+
-- IDE compatible with Spring Boot development
-- Git client
-- Maven installed locally
+- IDE compatible avec Spring Boot
+- Client Git
+- Maven installé localement
 
-## Functional Requirements
+## Exigences fonctionnelles
 
-### User Authentication & Authorization
-- Role-based access control:
-  - Admin: Full access to all features
-  - Manager: Access to view and edit employee data, cannot delete
-  - User: View-only access
+### Authentification & Autorisation
+- Contrôle d’accès basé sur les rôles:
+  - Admin: Accès total à toutes les fonctionnalités
+  - Manager: Lecture et modification (pas de suppression)
+  - User: Accès en lecture seule
 
-### Employee Management
-- **Create**: Add new employee with all required information
-- **Read**: View list of all employees and individual employee details
-- **Update**: Modify existing employee information
-- **Delete**: Remove employee records from the system
+### Gestion des employés
+- **Create**: Ajouter un nouvel employé
+- **Read**: Afficher tous les employés ou un seul
+- **Update**: Modifier les informations d’un employé
+- **Delete**: Supprimer un enregistrement
 
-### Employee Data Structure
-Required fields:
-- Employee ID (automatically generated)
-- First Name
-- Last Name
+### Structure des données employés
+Champs requis :
+- ID Employé (généré automatiquement)
+- Prénom
+- Nom
 - Email (unique)
-- Phone Number
-- Hire Date
-- Position
-- Department
-- Salary
+- Téléphone
+- Date d'embauche
+- Poste
+- Département
+- Salaire
 
-### Pages and UI
-- **/login**: Authentication page
-- **/employees**: List of all employees with search and filter capabilities
-- **/employees/add**: Form to add new employee
-- **/employees/edit/{id}**: Edit form for existing employee
-- **/employees/{id}**: Detailed view of employee information
+### Pages et UI
+- **/login**: Page de connexion
+- **/employees**: Liste des employés (avec recherche/filtrage)
+- **/employees/add**: Formulaire d’ajout
+- **/employees/edit/{id}**: Formulaire d’édition
+- **/employees/{id}**: Détails de l’employé
 
-## Non-functional Requirements
+## Exigences non fonctionnelles
 
 ### Performance
-- Page load time less than 2 seconds
-- Support for concurrent users (minimum 50 simultaneous users)
-- Database queries optimized for performance
+- Chargement des pages en moins de 2 secondes
+- Support d'au moins 50 utilisateurs simultanés
+- Requêtes SQL optimisées
 
-### Security
-- HTTPS encryption
-- Password hashing
-- Protection against SQL injection, XSS, and CSRF attacks
-- Input validation for all forms
-- Session management and timeout
+### Sécurité
+- Chiffrement HTTPS
+- Hachage des mots de passe
+- Protection contre les injections SQL, XSS, CSRF
+- Validation des entrées utilisateur
+- Gestion des sessions avec expiration
 
-### Reliability
-- Database backup procedure
-- Error logging and monitoring
-- Graceful error handling with user-friendly messages
+### Fiabilité
+- Procédures de sauvegarde de base de données
+- Journalisation des erreurs et surveillance
+- Gérer les problèmes avec des messages d’erreur conviviaux
 
-### Scalability
-- Designed to handle increasing number of employee records
-- Pagination for large datasets
+### Scalabilité
+- Prise en charge d’un nombre croissant d’employés
+- Pagination des résultats pour les gros volumes
 
-## CI/CD Pipeline
+## Acteurs et rôles
+  - Admin: Gestion complète des employés
+  - Manager: Consultation et modification des données
+  - User: Consultation uniquement des informations
+  - Développeur: Maintenance et évolution du système
+  - Testeur: Validation des fonctionnalités et sécurité
+  - DevOps: Mise en place et gestion du pipeline CI/CD
 
-### Source Control
-- GitHub repository for version control
-- Branch strategy:
-  - main: production-ready code
-  - develop: integration branch
-  - feature branches for development
+## Pipeline CI/CD
 
-### Continuous Integration
-- Jenkins pipeline configured to:
-  - Pull code from GitHub
-  - Build with Maven
-  - Run unit and integration tests
-  - Generate code quality reports
-  - Package application
+### Gestion de version
+- GitHub pour le versionnement
+- Branches:
+  - main: code prêt pour production
+  - develop: branche d’intégration
+  - feature: branches pour le  development
 
-### Artifact Management
-- Nexus Repository Manager to store:
-  - Maven dependencies
-  - Built application artifacts (.jar files)
-  - Docker images (if containerized)
+### Intégration continue (Jenkins)
+- Jenkins pipeline configuré pour:
+  - Pull depuis GitHub
+  - Build via Maven
+  - Lancement des tests
+  - Génération de rapports qualité
+  - Packaging
 
-### Deployment
-- Jenkins pipeline will deploy to:
-  - Development environment after each successful build
-  - QA/Test environment upon approval
-  - Production environment using manual trigger
+### Gestions des artéfacts
+- Nexus Repository Manager pour stocker:
+  - Dépendances Maven
+  - Fichiers .jar compilés
+  - Images Docker (si containerisé)
 
-## Testing Strategy
+### Déploiement
+- Jenkins pipeline déploiera:
+  - Environnement de développement : après chaque build
+  - QA/Test : après validation
+  - Production : déclenchement manuel
 
-### Test Types
-- Unit tests for service and repository layers
-- Integration tests for controller endpoints
-- UI tests for critical user flows
-- Security tests
+## Stratégie de tests
 
-### Test Coverage
-- Minimum 80% test coverage for business logic
-- All REST endpoints covered by integration tests
+### Types de tests
+- Tests unitaires (services, repositories)
+- Tests d’intégration (contrôleurs)
+- Tests UI (parcours critiques)
+- Tests de sécurité
 
-## Project Timeline and Milestones
+### Couverture minimale
+- 80 % pour la logique métier
+- Tous les endpoints REST couverts
 
-### Phase 1: Setup and Foundation (2 weeks)
-- Project setup with Spring Boot
-- Database schema design
-- CI/CD pipeline configuration
-- Authentication system implementation
+## Planification du projet
 
-### Phase 2: Core Functionality (3 weeks)
-- Employee entity and repository implementation
-- Service layer development
-- Basic CRUD operations
-- UI templates development
+### Phase 1 – Fondations (2 semaines)
+- Setup Spring Boot
+- Schéma BDD
+- Configuration CI/CD
+- Authentification
 
-### Phase 3: Refinement and Testing (2 weeks)
-- UI enhancements
-- Validation implementation
-- Comprehensive testing
-- Performance optimization
+### Phase 2 – Fonctionnalité (3 semaines)
+- Implémentation des entités/services
+- CRUD employés
+- Développement UI
 
-### Phase 4: Deployment and Documentation (1 week)
-- Final testing
-- Production deployment
-- User documentation
-- Technical documentation
+### Phase 3 – Tests et optimisation (2 semaines)
+- Améliorations UI
+- Validation
+- Tests complets
+- Optimisation performance
 
-## Getting Started
+### Phase 4 – Déploiement (1 semaine)
+- Tests finaux
+- Mise en production
+- Rédaction de documentation
 
-### Prerequisites
+## Guide de démarrage
+
+### Prérequis
 - JDK 17+
 - Maven 3.8+
 - MySQL 8.0+
@@ -205,37 +211,37 @@ Required fields:
    mvn spring-boot:run
    ```
 
-### Default Users
+### Utilisateurs par défaut
 - Admin: admin@company.com / admin123
 - Manager: manager@company.com / manager123
 - User: user@company.com / user123
 
-## Contributing Guidelines
+## Contribution & Bonnes pratiques Git
 
-### Branching Strategy
-- Create feature branches from `develop`
-- Name format: `feature/feature-name` or `bugfix/issue-description`
-- Create Pull Requests to merge into `develop`
+### Stratégie Git
+- Créer d'une branche feature depuis develop
+- Name: `feature/feature-name` ou `bugfix/issue-description`
+- Faire une Pull Request vers develop
 
-### Code Style
-- Follow Google Java Style Guide
-- Use meaningful variable and method names
-- Add comments for complex logic
+### Style de code
+- Suivre le Google Java Style Guide
+- Noms explicites pour les variables/méthodes
+- Commenter le code complexe
 
-### Commit Messages
-- Use meaningful commit messages
-- Reference issue numbers when applicable
-- Format: `[TYPE] Short description (#issue-number)`
+### Commits
+- Utiliser des messages de 'commit' utile
+- Liens vers issues si possible
+- Format : [TYPE] Description courte (#numéro_issue)
 
-### Pull Request Process
-1. Ensure code builds successfully and passes all tests
-2. Update documentation if necessary
-3. Request review from at least one team member
-4. Merge only after approval
+### Pull Requests
+1. S'assurer que le code se compile avec succès et que tous les tests passent
+2. Mettre à jour la documentation si nécessaire
+3. Demander un avis à au moins un membre de l'équipe
+4. usionner uniquement après approbation
 
-### Code Review Checklist
-- Code follows project style guidelines
-- Proper error handling is implemented
-- Security considerations are addressed
-- Tests are included and pass
-- Documentation is updated
+### Liste de vérification pour la relecture de code
+- Le code respecte les conventions de style du projet
+- La gestion des erreurs est correctement implémentée
+- Les aspects de sécurité sont pris en compte
+- Les test sont inclues et réussit
+- La documentation est à jour
