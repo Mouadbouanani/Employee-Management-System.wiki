@@ -4,16 +4,16 @@
 Bienvenue sur le wiki du projet Employee Management System ! Ce référentiel contient toute la documentation relative à notre application de gestion des employés basée sur Spring Boot.
 
 ## Table of Contents
-- [[Présentation du projet](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#project-overview)]
-- [[Spécifications techniques](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#technical-specifications)]
-- [[Exigences fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#functional-requirements)]
-- [[Exigences non fonctionnelles](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#non-functional-requirements)]
+- [[Présentation du projet]]
+- [[Spécifications techniques]]
+- [[Exigences fonctionnelles]]
+- [[Exigences non fonctionnelles]]
 - [[Acteurs et rôles]()]
-- [[Pipeline CI/CD](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#cicd-pipeline)]
+- [[Pipeline CI/CD]]
 - [[Stratégie de tests]()]
 - [[Planification du projet]()]
-- [[Guide de démarrage](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#getting-started)]
-- [[Contribution & bonnes pratiques Git](https://claude.ai/chat/9bc2d2b9-46a1-4440-9ef0-18ae2ac321d1#contributing-guidelines)]
+- [[Guide de démarrage]]
+- [[Contribution & bonnes pratiques Git]]
 
 ## Présentation du projet
 
